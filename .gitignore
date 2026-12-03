@@ -1,0 +1,5 @@
+# KiCad lock files (transient, contain hostname/username)
+~*.lck
+
+# Nested KiCad autosave history repo (has its own .git)
+.history/

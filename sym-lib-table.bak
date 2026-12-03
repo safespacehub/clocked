@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TPS7A2033PYCJR")(type "KiCad")(uri "${KIPRJMOD}/components/TPS7A2033PYCJR/2026-11-25_18-22-47.kicad_sym")(options "")(descr ""))
+)

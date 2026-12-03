@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "TPS7A2033PYCJR") (type "KiCad") (uri "${KIPRJMOD}/components/TPS7A2033PYCJR") (options "") (descr ""))
+	(lib (name "SA10-21") (type "KiCad") (uri "${KIPRJMOD}/components/SA10-21/footprints.pretty") (options "") (descr ""))
+)
